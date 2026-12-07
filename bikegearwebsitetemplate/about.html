@@ -1,0 +1,816 @@
+
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | FORGE Fitness</title>
+
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+
+    <style>
+
+        /* FORGE Fitness - About Page Design */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0b0b0b;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* HEADER */
+
+        #header {
+            width: 100%;
+            max-width: none;
+            height: auto;
+            min-height: 90px;
+            padding: 25px 6%;
+            margin: 0;
+            background: #0b0b0b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #292929;
+        }
+
+        #logo {
+            float: none;
+            width: auto;
+            height: auto;
+            padding: 0;
+            margin: 0;
+            background: none;
+        }
+
+        #logo a {
+            display: block;
+            text-decoration: none;
+            color: #ffffff;
+        }
+
+        .brand-name {
+            font-size: 38px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            line-height: 1;
+        }
+
+        .brand-subtitle {
+            font-size: 10px;
+            letter-spacing: 7px;
+            margin-top: 7px;
+        }
+
+        #navigation {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            float: none;
+            width: auto;
+            height: auto;
+        }
+
+        #navigation li {
+            float: none;
+            width: auto;
+            height: auto;
+            padding: 0;
+            margin: 0;
+            background: none;
+        }
+
+        #navigation li a {
+            display: block;
+            background: none;
+            color: #bdbdbd;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-decoration: none;
+            text-transform: uppercase;
+            line-height: normal;
+            padding: 12px 0;
+            width: auto;
+            height: auto;
+            transition: color 0.3s;
+        }
+
+        #navigation li a:hover,
+        #navigation li.active a {
+            color: #ffffff;
+            background: none;
+        }
+
+        #navigation li.active a {
+            border-bottom: 2px solid #ffffff;
+        }
+
+        /* MAIN BODY */
+
+        #body {
+            width: 100%;
+            max-width: none;
+            padding: 0;
+            margin: 0;
+            background: #0b0b0b;
+        }
+
+        /* HERO SECTION */
+
+        #contents {
+            width: 100%;
+            max-width: none;
+            padding: 0;
+            margin: 0;
+            background: none;
+        }
+
+        .about-hero {
+            min-height: 560px;
+            display: flex;
+            align-items: center;
+            padding: 80px 8%;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(0,0,0,0.90),
+                    rgba(0,0,0,0.20)
+                ),
+                url("images/hero.jpg") center / cover no-repeat;
+        }
+
+        .hero-text {
+            max-width: 650px;
+        }
+
+        .eyebrow {
+            color: #c4c4c4;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        #contents .about-hero h1 {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #ffffff;
+            font-size: clamp(48px, 7vw, 100px);
+            font-weight: 900;
+            line-height: 0.95;
+            letter-spacing: -3px;
+            margin: 25px 0;
+            padding: 0;
+            text-transform: uppercase;
+        }
+
+        #contents .hero-text p {
+            color: #dddddd;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 470px;
+            margin: 25px 0;
+        }
+
+        .forge-button {
+            display: inline-block;
+            background: #ffffff;
+            color: #111111;
+            padding: 18px 30px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .forge-button:hover {
+            background: #bdbdbd;
+            color: #000000;
+        }
+
+        /* BRAND STATEMENT */
+
+        .brand-statement {
+            background: #ededeb;
+            color: #111111;
+            text-align: center;
+            padding: 90px 8%;
+        }
+
+        .brand-statement h2 {
+            font-size: clamp(30px, 5vw, 64px);
+            font-weight: 900;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+            margin: 0 0 20px;
+            line-height: 1.1;
+        }
+
+        #contents .brand-statement p {
+            max-width: 650px;
+            margin: auto;
+            color: #444444;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* OUR STORY */
+
+        .story-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 60px;
+            padding: 90px 8%;
+        }
+
+        #contents .story-section img {
+            display: block;
+            float: none;
+            width: 100%;
+            height: 460px;
+            object-fit: cover;
+            margin: 0;
+            border: none;
+        }
+
+        .story-text h2 {
+            font-size: clamp(32px, 4vw, 58px);
+            font-weight: 900;
+            letter-spacing: -2px;
+            line-height: 1.1;
+            text-transform: uppercase;
+            margin: 20px 0;
+            color: #ffffff;
+        }
+
+        #contents .story-text p {
+            color: #bdbdbd;
+            font-size: 16px;
+            line-height: 1.9;
+            margin: 20px 0;
+        }
+
+        /* TRAINING SPACES */
+
+        #articles {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            padding: 80px 6%;
+            background: #141414;
+            border: none;
+        }
+
+        .section-heading {
+            margin-bottom: 40px;
+        }
+
+        .section-heading h2 {
+            color: #ffffff;
+            font-size: clamp(32px, 5vw, 65px);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin: 15px 0;
+        }
+
+        #articles .section-heading p {
+            color: #bdbdbd;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        #articles ul {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+        }
+
+        #articles ul li,
+        #articles ul li.last {
+            width: auto;
+            float: none;
+            margin: 0;
+            padding: 0;
+            background: #1c1c1c;
+        }
+
+        .image-container {
+            overflow: hidden;
+        }
+
+        #articles ul li img {
+            display: block;
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            margin: 0;
+            border: none;
+            transition: transform 0.5s ease;
+        }
+
+        #articles ul li:hover img {
+            transform: scale(1.06);
+        }
+
+        .card-content {
+            padding: 28px;
+        }
+
+        .card-number {
+            color: #999999;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .card-content h3 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin: 15px 0;
+        }
+
+        #articles .card-content p {
+            color: #bdbdbd;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+
+        #articles .card-content a {
+            display: inline-block;
+            float: none;
+            background: none;
+            color: #ffffff;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-top: 15px;
+            padding: 0 0 5px;
+            border-bottom: 1px solid #ffffff;
+        }
+
+        /* CALL TO ACTION */
+
+        .join-section {
+            background: #ededeb;
+            color: #111111;
+            text-align: center;
+            padding: 85px 6%;
+        }
+
+        .join-section h2 {
+            font-size: clamp(36px, 6vw, 76px);
+            font-weight: 900;
+            letter-spacing: -3px;
+            text-transform: uppercase;
+            margin: 0 0 20px;
+        }
+
+        .join-section p {
+            color: #444444;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .join-section .forge-button {
+            background: #111111;
+            color: #ffffff;
+        }
+
+        .join-section .forge-button:hover {
+            background: #444444;
+        }
+
+        /* FOOTER */
+
+        #footer {
+            background: #0b0b0b;
+            width: 100%;
+            padding: 45px 6%;
+            margin: 0;
+            border-top: 1px solid #292929;
+        }
+
+        #footnote {
+            width: 100%;
+            max-width: none;
+            background: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        #footnote ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            list-style: none;
+            margin: 25px 0;
+            padding: 0;
+            float: none;
+            width: auto;
+        }
+
+        #footnote ul li {
+            float: none;
+            padding: 0;
+            margin: 0;
+            background: none;
+        }
+
+        #footnote ul li a {
+            color: #bdbdbd;
+            background: none;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        #footnote ul li a:hover {
+            color: #ffffff;
+        }
+
+        #footnote span {
+            display: block;
+            float: none;
+            color: #bdbdbd;
+            font-size: 12px;
+            line-height: 2;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            #header {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            #navigation {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .about-hero {
+                min-height: 480px;
+                padding: 60px 6%;
+            }
+
+            .story-section {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                padding: 60px 6%;
+            }
+
+            #contents .story-section img {
+                height: 350px;
+            }
+
+            #articles ul {
+                grid-template-columns: 1fr;
+            }
+
+            #articles ul li img {
+                height: 320px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <div id="header">
+
+        <div id="logo">
+            <a href="index.html">
+                <div class="brand-name">FORGE.</div>
+                <div class="brand-subtitle">FITNESS</div>
+            </a>
+        </div>
+
+        <ul id="navigation">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="active">
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="blog.html">Training</a>
+            </li>
+
+            <li>
+                <a href="journey.html">Membership</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="body">
+
+        <div id="contents">
+
+            <!-- HERO -->
+
+            <section class="about-hero">
+
+                <div class="hero-text">
+
+                    <div class="eyebrow">
+                        The FORGE Philosophy
+                    </div>
+
+                    <h1>
+                        Built.<br>
+                        Not Given.
+                    </h1>
+
+                    <p>
+                        More than a place to train.
+                        FORGE is a space for ambition,
+                        discipline and becoming the strongest
+                        version of yourself.
+                    </p>
+
+                    <a href="blog.html" class="forge-button">
+                        Discover Our Training
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- BRAND STATEMENT -->
+
+            <section class="brand-statement">
+
+                <h2>
+                    Strength Is a Lifestyle.
+                </h2>
+
+                <p>
+                    We believe progress is built through
+                    consistency, not perfection. Every session
+                    is an opportunity to challenge yourself,
+                    develop confidence and move one step closer
+                    to the person you want to become.
+                </p>
+
+            </section>
+
+            <!-- OUR STORY -->
+
+            <section class="story-section">
+
+                <img src="/Users/mac/Downloads/bikegearwebsitetemplate/reception.jpg"
+                     alt="Modern FORGE Fitness reception">
+
+                <div class="story-text">
+
+                    <div class="eyebrow">
+                        Who We Are / 01
+                    </div>
+
+                    <h2>
+                        A Space for<br>
+                        Something More.
+                    </h2>
+
+                    <p>
+                        FORGE Fitness is a gym concept built
+                        around the belief that training should
+                        be an experience, not simply a routine.
+                    </p>
+
+                    <p>
+                        Our vision brings together modern
+                        equipment, intentional design and a
+                        focused atmosphere where everyone
+                        can pursue their own goals.
+                    </p>
+
+                    <a href="journey.html" class="forge-button">
+                        Explore Membership
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- TRAINING AREAS -->
+
+        <div id="articles">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">
+                    The FORGE Experience / 02
+                </div>
+
+                <h2>
+                    Find Your Edge.
+                </h2>
+
+                <p>
+                    Three dedicated training spaces.
+                    One commitment to progress.
+                </p>
+
+            </div>
+
+            <ul>
+
+                <!-- STRENGTH -->
+
+                <li>
+
+                    <div class="image-container">
+                        <img src="/Users/mac/Downloads/bikegearwebsitetemplate/strength.jpg"
+                             alt="Strength training equipment">
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-number">01 / POWER</div>
+
+                        <h3>Strength.</h3>
+
+                        <p>
+                            Build your foundation with free
+                            weights, resistance machines
+                            and focused strength training.
+                        </p>
+
+                        <a href="blog.html">
+                            EXPLORE STRENGTH
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <!-- CARDIO -->
+
+                <li>
+
+                    <div class="image-container">
+                        <img src="/Users/mac/Downloads/bikegearwebsitetemplate/cardio.jpg"
+                             alt="Modern cardio training area">
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-number">02 / PERFORMANCE</div>
+
+                        <h3>Endurance.</h3>
+
+                        <p>
+                            Challenge your limits, improve
+                            cardiovascular fitness and
+                            develop lasting endurance.
+                        </p>
+
+                        <a href="blog.html">
+                            EXPLORE CARDIO
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <!-- RECOVERY -->
+
+                <li class="last">
+
+                    <div class="image-container">
+                        <img src="/Users/mac/Downloads/bikegearwebsitetemplate/recovery.jpg"
+                             alt="Recovery and mobility studio">
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-number">03 / BALANCE</div>
+
+                        <h3>Recovery.</h3>
+
+                        <p>
+                            Reset your body and mind through
+                            mobility, stretching and
+                            intentional recovery.
+                        </p>
+
+                        <a href="blog.html">
+                            EXPLORE RECOVERY
+                        </a>
+
+                    </div>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- MEMBERSHIP CALL TO ACTION -->
+
+        <section class="join-section">
+
+            <h2>
+                Earn Your Next Level.
+            </h2>
+
+            <p>
+                Your journey starts with a decision.
+            </p>
+
+            <a href="journey.html" class="forge-button">
+                Discover Membership
+            </a>
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <div id="footer">
+
+        <div id="footnote">
+
+            <div class="brand-name">FORGE.</div>
+
+            <div class="brand-subtitle">FITNESS</div>
+
+            <ul>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li class="active">
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="blog.html">Training</a>
+                </li>
+
+                <li>
+                    <a href="journey.html">Membership</a>
+                </li>
+
+            </ul>
+
+            <span>
+                &copy; 2026 FORGE Fitness.
+                <br>
+                Created by Aung Min Khant
+                <br>
+                Student ID: 25229511
+                <br>
+                University Website Project
+            </span>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
